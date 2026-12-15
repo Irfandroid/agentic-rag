@@ -18,7 +18,7 @@ import rag  # noqa: E402
 import ui  # noqa: E402
 import weblab  # noqa: E402
 
-REPO = "https://github.com/Irfandroid/ai-lab-agentic-rag"
+REPO = "https://github.com/Irfandroid/agentic-rag"
 
 
 @lru_cache(maxsize=1)

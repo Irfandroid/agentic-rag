@@ -28,4 +28,4 @@ pytest -q
 | Refusal | score < 0.12 |
 | Citation | verified id |
 
-Part of [AI Portfolio Lab](https://github.com/Irfandroid/ai-portfolio-lab). MIT licensed.
+MIT licensed.
